@@ -1,0 +1,3 @@
+<?php
+$adminPassword = 'ChangeThisAdmin123!';
+?>

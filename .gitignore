@@ -1,0 +1,15 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Dependencies
+/vendor/
+admin_config.local.php
