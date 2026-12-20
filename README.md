@@ -234,31 +234,3 @@ The following functionalities were tested:
 **Development Environment:** XAMPP (Localhost)
 
 **Deployment Status:** Not deployed. The project is developed and tested locally.
-
----
-
-*Created to showcase handmade art and encourage creative connections.*
-About
-
-Personal Art Portfolio and Creative Collaboration Website
-
-Resources
-Readme
-Activity
-Stars
-0 stars
-Watchers
-0 watching
-Forks
-0 forks
-Releases
-No releases published
-Create a new release
-Packages
-No packages published
-Publish your first package
-Contributors
-1
- (1)
-@Rnehasree19
-Rnehasree19
